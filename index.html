@@ -96,20 +96,20 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .work-card .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:60px;height:60px;border-radius:50%;background:rgba(255,255,255,.94);color:var(--ink);display:grid;place-items:center;font-size:20px}
 
 /* About — bold feature section */
-.about{background:var(--ink);color:#FFF6F1;border-radius:28px;margin:0 var(--pad);padding:72px 6vw}
+.about{background:var(--ink);color:#FFF6F1;border-radius:28px;margin:0 var(--pad);padding:72px 6vw;text-align:center}
 .about h2{color:#fff;font-size:clamp(3rem,9vw,6.5rem);letter-spacing:.02em}
 .about h2 em{color:#F6E3DE}
-.about .lead{color:#F6E3DE;font-size:1.15rem;margin-top:20px;max-width:52ch}
+.about .lead{color:#F6E3DE;font-size:1.15rem;margin:20px auto 0;max-width:52ch}
 .about .btn{margin-top:30px}
 .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:56px}
-.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:26px 22px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:26px 22px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:4px 14px}
 .stat.dark{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.22)}
 .stat b{display:block;font:clamp(3rem,7vw,4.5rem)/1 var(--serif);font-weight:700;-webkit-text-stroke:.6px #fff;color:#fff}
-.stat span{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
-.stat p{flex-basis:100%;font-size:.85rem;opacity:.9;margin-top:10px;max-width:34ch}
+.stat>span{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+.stat p{flex-basis:100%;font-size:.85rem;opacity:.9;margin:10px auto 0;max-width:34ch}
 .brands{margin-top:48px}
 .brands h3{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;opacity:.85;margin-bottom:18px}
-.brand-row{display:flex;flex-wrap:wrap;gap:12px}
+.brand-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 .brand-chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:11px 22px;font-size:.9rem;letter-spacing:.05em}
 
 /* Services */
